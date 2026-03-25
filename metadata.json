@@ -1,0 +1,5 @@
+{
+  "name": "Text-to-Audio",
+  "description": "Convert any text into natural-sounding speech for an immersive audio experience.",
+  "requestFramePermissions": []
+}

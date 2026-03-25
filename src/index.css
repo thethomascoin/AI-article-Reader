@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #007fb4;
+  --color-primary-40: #006590;
+  --color-primary-90: #c8e6ff;
+  --color-primary-95: #e5f2ff;
+  
+  --color-secondary-40: #4f606e;
+  --color-secondary-90: #d2e5f5;
+  
+  --color-neutral-10: #191c1e;
+  --color-neutral-90: #e2e2e5;
+  --color-neutral-95: #f0f0f3;
+  --color-neutral-98: #f9f9fc;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-98 text-neutral-10 font-sans;
+  }
+}
